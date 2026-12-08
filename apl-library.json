@@ -1,0 +1,20 @@
+{
+  "name": "simple_image_gallery",
+  "package": "simple-image-gallery",
+  "version": "1.0.0",
+  "title": "مكتبة simple_image_gallery — مكتبة simple_image_gallery للغة APL للغة APL",
+  "description": "مكتبة simple_image_gallery للغة APL. كلمات عربية للغة APL تلف حزمة simple_image_gallery.",
+  "entry": "simple_image_gallery_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "simple-image-gallery"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "simple_image_gallery"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-simple_image_gallery"
+}
